@@ -9,7 +9,10 @@ function App() {
   return (
     <>
       <h1>mida</h1>
+      <h2>rivals 2 player + typescript/react dev</h2>
+      <h3>socials</h3>
       
+      <h3>pages</h3>
     </>
   )
 }
